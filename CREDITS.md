@@ -10,6 +10,7 @@ This file is generated from `content/image_credits.json` by `python scripts/week
 | File | Person | Licence | Author | Source |
 |---|---|---|---|---|
 | `albert-einstein.jpg` | Albert Einstein | Public domain | Oren Jack Turner | [Commons](https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg) |
+| `benjamin-franklin.jpg` | Benjamin Franklin | Public domain | Joseph-Siffred Duplessis | [Commons](https://commons.wikimedia.org/wiki/File:Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg) |
 | `franklin-d-roosevelt.jpg` | Franklin D. Roosevelt | CC BY 2.0 | Leon Perskie | [Commons](https://commons.wikimedia.org/wiki/File:FDR-1944-Campaign-Portrait_(3x4_retouched,_cropped).jpg) |
 | `mahatma-gandhi.jpg` | Mahatma Gandhi | Public domain | Elliott & Fry | [Commons](https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg) |
 | `martin-luther-king-jr.jpg` | Martin Luther King Jr. | Public domain | Yoichi Okamoto | [Commons](https://commons.wikimedia.org/wiki/File:Martin_Luther_King,_Jr._and_Lyndon_Johnson_(cropped).jpg) |
