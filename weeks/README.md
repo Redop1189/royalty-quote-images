@@ -4,7 +4,7 @@ One page per week: each post's time (IST), card, caption with a copy button, and
 
 | Week | Posts | Posted |
 |---|---|---|
-| [Mon 30 Nov 2026 – Sun 06 Dec 2026](2026-11-30.md) | 28 | 3 |
+| [Mon 30 Nov 2026 – Sun 06 Dec 2026](2026-11-30.md) | 28 | 4 |
 
 ## Reserves
 
